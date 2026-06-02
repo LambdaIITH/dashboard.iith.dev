@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "apps": [
+      "6D87Q6K99D.dev.iith.dashboard"
+    ],
+    "details": [
+      {
+        "appID": "6D87Q6K99D.dev.iith.dashboard",
+        "paths": [
+          "*"
+        ]
+      }
+    ]
+  }
+}
